@@ -1,0 +1,43 @@
+{
+  "name": "ryfie-care-plus",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "shopify app dev",
+    "build": "remix vite:build",
+    "start": "remix-serve build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "@remix-run/node": "^2",
+    "@remix-run/react": "^2",
+    "@shopify/app-bridge-react": "^4",
+    "@shopify/polaris": "^13",
+    "@shopify/shopify-app-remix": "^3",
+    "@shopify/shopify-api": "^11",
+    "@shopify/shopify-app-session-storage-prisma": "^5",
+    "prisma": "^6",
+    "react": "^19",
+    "react-dom": "^19",
+    "zod": "^4",
+    "dayjs": "^1",
+    "clsx": "^2",
+    "tailwindcss": "^4"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5",
+    "vite": "^7",
+    "vitest": "^3",
+    "eslint": "^9"
+  }
+}
